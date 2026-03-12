@@ -13,6 +13,7 @@
       } else if (nota < 9) {
         document.getElementById("resultado").innerHTML = "NOTABLE";
       } else {
-        document.getElementById("resultado").innerHTML = "EXCELLENTe";
+        document.getElementById("resultado").innerHTML = "EXCELLENTE";
       }
     }
+
